@@ -111,11 +111,11 @@
   },
   "overrides": {
     "brace-expansion": "5.0.12",
-    "fast-uri": "3.1.8",
+    "fast-uri": "3.1.9",
     "http-cache-semantics": "4.3.0",
     "source-map-js": "1.2.2",
     "undici": "6.29.1",
-    "vite": "8.3.4"
+    "vite": "8.3.7"
   },
   "trustedDependencies": []
 }

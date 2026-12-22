@@ -49,6 +49,7 @@
     "sort-imports": "off",
     "func-style": "off",
     "no-ternary": "off",
+    "one-var": "off",
     "no-continue": "off",
     "no-inline-comments": "off",
     "capitalized-comments": "off",
